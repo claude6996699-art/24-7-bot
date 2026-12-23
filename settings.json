@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "KYZOUS_SMP_S2.aternos.me",
-    "port": 44573,
+    "ip": "KYZOUS-SMP-S2.aternos.me",
+    "port": 40234,
     "version": "1.20.1",
     "try-creative": false
   },
